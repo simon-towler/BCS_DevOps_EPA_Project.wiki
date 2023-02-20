@@ -5,7 +5,7 @@ The developer will push technical issues directly to `main`.
 
 User Stories will be tracked as Issues labeled `user-story`. They will use the Issue number as their ID number.
 A linked branch will be created in GitHub for each User Story worked.
-The branch name will begin with `user-stories/`, followed by the branch name GitHub generates for the issue.
+The branch name will begin with `user-stories/`, followed by the branch name GitHub generates for the issue. This will automatically include the Issue number as ID number for the User Story.
 For example:
 
 [user-stories/2-user-can-record-api-url-endpoint-with-vulnerability](user-stories/2-user-can-record-api-url-endpoint-with-vulnerability)
